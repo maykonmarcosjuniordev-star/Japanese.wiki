@@ -1,1 +1,0 @@
-Kanji/Jouyo Kanji.md

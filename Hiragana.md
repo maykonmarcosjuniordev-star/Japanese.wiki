@@ -1,1 +1,0 @@
-Kana/Hiragana.md
