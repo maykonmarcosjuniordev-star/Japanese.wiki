@@ -1,0 +1,7 @@
+{
+  "remoteURL": "git@github.com:maykonmarcosjuniordev-star/Japanese.wiki.git",
+  "gitLocation": "",
+  "syncinterval": 60,
+  "isSyncOnLoad": true,
+  "checkStatusOnLoad": true
+}
