@@ -19,15 +19,14 @@ Sometimes the words in Katakana may not even be correct English or have a differ
 
 ## Katakana Table
 
-|n|w|r|y|m|h|n|t|s|k|||
+|||n|w|r|y|m|h|n|t|s|k|
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|ン (n)|ワ|ラ|ヤ|マ|ハ|ナ|タ|サ|カ|ア|a|
-||ヰ*|リ||ミ|ヒ|ニ|チ (chi)|シ  (shi)|キ|イ|i|
-|||ル|ユ|ム|フ  (fu)|ヌ|ツ (tsu)|ス|ク|ウ|u|
-||ヱ*|レ||メ|ヘ|ネ|テ|セ|ケ|エ|e|
-||ヲ* (o)|ロ|ヨ|モ|ホ|ノ|ト|ソ|コ|オ|o|
+|a|ア|ン (n)|ワ|ラ|ヤ|マ|ハ|ナ|タ|サ|カ|
+|i|イ||ヰ*|リ||ミ|ヒ|ニ|チ (chi)|シ (shi)|キ|
+|u|ウ|||ル|ユ|ム|フ (fu)|ヌ|ツ (tsu)|ス|ク|
+|e|エ||ヱ*|レ||メ|ヘ|ネ|テ|セ|ケ|
+|o|オ||ヲ* (o)|ロ|ヨ|モ|ホ|ノ|ト|ソ|コ|
 
-[[TODO]]
 - means it is obsolete or rarely used
 
 Notes

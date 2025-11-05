@@ -59,10 +59,24 @@
             "id": "b189d9670250b5a8",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Kana/Katakana.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Katakana"
             }
           }
         ],
@@ -187,12 +201,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Kana/Katakana.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Katakana"
             }
           }
         ],
@@ -216,12 +231,12 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "69d23827abc411d4",
+  "active": "b189d9670250b5a8",
   "lastOpenFiles": [
     "TODO.md",
+    "Grammar/Grammar.md",
     "Kanji/Kanji.md",
     "Grammar/Particles.md",
-    "Grammar/Grammar.md",
     "Home.md",
     "Grammar/***Particles***.md",
     "Grammar/Verbs.md",
