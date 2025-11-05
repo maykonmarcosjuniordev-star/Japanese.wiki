@@ -3,8 +3,8 @@
   "search": "",
   "showTags": true,
   "showAttachments": true,
-  "hideUnresolved": false,
-  "showOrphans": true,
+  "hideUnresolved": true,
+  "showOrphans": false,
   "collapse-color-groups": true,
   "colorGroups": [
     {
@@ -39,6 +39,6 @@
   "repelStrength": 5,
   "linkStrength": 1,
   "linkDistance": 378,
-  "scale": 0.7947214832364364,
+  "scale": 1.169853002538854,
   "close": true
 }

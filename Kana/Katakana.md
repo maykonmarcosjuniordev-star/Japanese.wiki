@@ -1,4 +1,4 @@
-[]Katakana represents the same set of phonetic sounds as Hiragana
+Katakana represents the same set of phonetic sounds as Hiragana
 
 - But all the characters are different.
 
@@ -6,7 +6,7 @@ _Katakana_ is mainly used for words imported from foreign languages.
 
 - It can also be used to emphasize certain words similar to the function of _italics_.
 
-Since foreign words must fit into this limited set of [consonants+vowel] sounds, they undergo many radical changes.
+Since foreign words must fit into this limited set of consonants+vowel sounds, they undergo many radical changes.
 
 - Therefore resulting in instances where English speakers can't understand words that are supposed to be derived from English!
 - It is better to completely forget the original English word, and treat the word as an entirely separate Japanese word,

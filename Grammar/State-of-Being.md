@@ -1,8 +1,8 @@
 
 |          | Positive                                                                                            |             | Negative                                                                                               |                |
 | -------- | --------------------------------------------------------------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------ | -------------- |
-| Non-Past | [学生](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)（だ） | Is student  | [学生](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)じゃない   | Is not student |
-| Past     | [学生](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)だった | Was student | [学生](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)じゃなかった | Was not st     |
+| Non-Past | 学生（だ） | Is student  | 学生 じゃない   | Is not student |
+| Past     | 学生 だった | Was student | 学生じゃなかった | Was not st     |
 |          |                                                                                                     |             |                                                                                                        |                |
 
  ## Normal State of Being
@@ -11,9 +11,9 @@
 1. 人 【ひと】 - person
 2. 学生 【がく・せい】 - student
 3. 元気 【げん・き】 - healthy; lively※Used as a greeting to indicate whether one is well
-4. [人](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)***だ***。Is person.
-5. [学生](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)***だ***。Is student.
-6. [元気](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)***だ***。Is well.
+4. 人 ***だ***。Is person.
+5. 学生 ***だ***。Is student.
+6. 元気 ***だ***。Is well.
 
 **Problem**: A state-of-being can also be implied without using 「だ」!
 - You can say you're doing well or someone is a student without using 「だ」 at all.
@@ -42,7 +42,7 @@ In Japanese, negative and past tense are all expressed by conjugation.
 
 Conjugation rules for the negative state-of-being
 
-- Attach 「じゃない」 to the noun or na-adjectiveExample: [学生](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)＋じゃない＝[学生](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)***じゃない***
+- Attach 「じゃない」 to the noun or na-adjectiveExample: 学生 ***じゃない***
 - Examples
 
 | Kanji | Kana  | Meaning |
@@ -70,6 +70,6 @@ Conjugation rules for the past state-of-being
     1. Example: 友達 ***じゃな~~い~~*** → 友達 じゃな ***かった*** ＝ 友達 じゃな かった
  
  Examples
-1. [学生](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)***だった***。Was student.
-2. [友達](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)***じゃなかった***。Was not friend.
-3. [元気](notion://www.notion.so/29d8e7e69773807f945fc75b99ff8159?v=29d8e7e6977380a190c6000ca13e4063)***じゃなかった***。Was not well.
+1. 学生 ***だった***。Was student.
+2. 友達 ***じゃなかった***。Was not friend.
+3. 元気 ***じゃなかった***。Was not well.
