@@ -1,5 +1,5 @@
 
-create relations between things by designing a subject using the particles 「は」、「も」、 and 「が」.
+Create relations between things by designing a subject using the particles 「は」、「も」、 and 「が」.
 
 
 ### Particles used with verbs
