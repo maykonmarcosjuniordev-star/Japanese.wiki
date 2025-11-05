@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Grammar/Particles.md",
-                "mode": "source",
+                "file": "Grammar/Grammar.md",
+                "mode": "preview",
                 "source": true,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -28,7 +28,51 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Particles"
+              "title": "Grammar"
+            },
+            "group": "b80b02bf97ab62bb"
+          }
+        ]
+      },
+      {
+        "id": "6dbea4dc54fb48a4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9f950e5583aa2552",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Grammar/Grammar.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 2.917742677318888,
+                  "close": false
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             },
             "group": "b80b02bf97ab62bb"
           }
@@ -241,7 +285,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Grammar/Particles.md",
+            "file": "Grammar/Grammar.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -300,12 +344,15 @@
   },
   "active": "55002a38e1a258a7",
   "lastOpenFiles": [
+    "Grammar/Grammar.md",
     "Kana/Hiragana.md",
+    "Kana/Furigana.md",
+    "Kana/Okurigana.md",
+    "Kana/Katakana.md",
+    "Grammar/State-of-Being.md",
+    "Grammar/Particles.md",
     "Home.md",
     "Kanji/Kanji.md",
-    "Grammar/Grammar.md",
-    "Kana/Katakana.md",
-    "Grammar/Particles.md",
     "TODO.md"
   ]
 }
