@@ -28,7 +28,12 @@ Notes
 
 # Pronounce Details
 
-There special cases to watch for
+Intonation of high and low pitches is a crucial aspect of the spoken language.
+- For example, homophones can have different pitches of low and high tones resulting in a slightly different sound despite sharing the same pronunciation.
+- It is not practical to memorize or attempt to logically create rules for pitches, especially since it can change depending on the context or the dialect.
+- The only practical approach is to get the general sense of pitches by mimicking native Japanese speakers with careful listening and practice.
+
+There are also special cases to watch for
 
 ## The Muddied Sounds
 

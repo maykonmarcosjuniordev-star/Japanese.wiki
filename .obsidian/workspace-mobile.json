@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Kana/Katakana.md",
+                "file": "Kana/Hiragana.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Katakana"
+              "title": "Hiragana"
             },
             "group": "b80b02bf97ab62bb"
           }
@@ -192,7 +192,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "",
+            "query": "Pron",
             "matchingCase": false,
             "explainSearch": false,
             "collapseAll": false,
@@ -229,7 +229,7 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 1
   },
   "right": {
     "id": "dc0612f475aa4fbf",
@@ -241,7 +241,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Kana/Katakana.md",
+            "file": "Kana/Hiragana.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -300,11 +300,11 @@
   },
   "active": "55002a38e1a258a7",
   "lastOpenFiles": [
-    "Grammar/Particles.md",
     "Home.md",
     "Kanji/Kanji.md",
-    "Kana/Katakana.md",
     "Grammar/Grammar.md",
+    "Kana/Katakana.md",
+    "Grammar/Particles.md",
     "TODO.md"
   ]
 }

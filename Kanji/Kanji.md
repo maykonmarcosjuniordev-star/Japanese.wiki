@@ -9,6 +9,8 @@ All the resources you need to begin learning Kanji are on the web for free at [j
 - Simply researching 'kanji name' + mnemonics
 	- Be careful to not arrive on a Chinese site
 - It's useful creating your own interpretation of how the shape relates with the meaning
+
+
 # What is Kanji?
 
 In Japanese, nouns and stems of adjectives and verbs are almost all written in Chinese characters called _Kanji_. Adverbs are also fairly frequently written in Kanji as well.
@@ -61,7 +63,7 @@ Almost every character has two different readings
 To explain the reading, the sound of the Kanji can be informed through [[Hiragana]] and [[Katakana]] on the top of the Kanji
 - This is called [[Furigana]]. 
 
-### Special Caes
+### Special Cases
 
 Readings of Kanji can change slightly in a compound word to make the word easier to say.
 - The more common transformations include the / h / sounds changing to either / b / or / p / sounds or 「つ」 becoming 「っ」.
