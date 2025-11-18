@@ -13,9 +13,9 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Grammar/Grammar.md",
+                "file": "Kana/Katakana.md",
                 "mode": "preview",
-                "source": true,
+                "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Grammar"
+              "title": "Katakana"
             },
             "group": "b80b02bf97ab62bb"
           }
@@ -332,6 +332,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "markdown-importer:Open format converter": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -344,6 +345,7 @@
   },
   "active": "55002a38e1a258a7",
   "lastOpenFiles": [
+    "TODO.md",
     "Grammar/Grammar.md",
     "Kana/Hiragana.md",
     "Kana/Furigana.md",
@@ -352,7 +354,6 @@
     "Grammar/State-of-Being.md",
     "Grammar/Particles.md",
     "Home.md",
-    "Kanji/Kanji.md",
-    "TODO.md"
+    "Kanji/Kanji.md"
   ]
 }
